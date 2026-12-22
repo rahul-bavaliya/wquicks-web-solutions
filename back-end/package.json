@@ -13,7 +13,7 @@
         "db:deploy:prod": "wrangler d1 execute wquicks-db-prod --remote --file=./schema.sql"
     },
     "dependencies": {
-        "hono": "^4.6.14",
+        "hono": "^4.13.26",
         "resend": "^6.6.0"
     },
     "devDependencies": {
